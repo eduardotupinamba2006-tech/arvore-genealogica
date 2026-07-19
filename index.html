@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Árvore Genealógica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>🌳 Árvore Genealógica</h1>
+    <p class="hint">Clique em uma pessoa para ver mais detalhes</p>
+    <div class="tree" id="tree"></div>
+  </main>
+
+  <div class="modal-overlay hidden" id="overlay">
+    <div class="modal">
+      <button class="close-btn" id="close-btn">✕</button>
+      <div class="avatar" id="modal-avatar"></div>
+      <h2 id="modal-name"></h2>
+      <p id="modal-role"></p>
+      <p id="modal-info"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
